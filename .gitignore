@@ -1,0 +1,5 @@
+__pycache__/
+.pytest_cache/
+.venv/
+hotel_bookings_cleaned.csv
+.ipynb_checkpoints/
